@@ -1,4 +1,4 @@
-# LingoGo (aplikasi mobile)
+# LingoGo (mobile-app), refer to LingoGo original repository
 
 Aplikasi React Native (Expo) untuk LingoGo. Wisatawan mencari kota, melihat frasa bahasa
 daerahnya per kategori, lalu melanjutkan belajar lewat sejarah tempat itu dan kelas yang
