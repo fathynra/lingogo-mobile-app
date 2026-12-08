@@ -1,0 +1,12 @@
+# EAS memakai .gitignore untuk memilih berkas yang diunggah ke server build. Karena
+# .gitignore di akar repo mengabaikan seluruh folder mobile-app/, tanpa berkas ini
+# proyeknya akan terunggah kosong dan build gagal. Saat .easignore ada, EAS memakainya
+# dan mengabaikan .gitignore.
+node_modules/
+.expo/
+dist/
+*.apk
+*.aab
+
+# Variabel untuk APK diambil dari eas.json, jadi .env tidak perlu ikut.
+.env

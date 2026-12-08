@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+*.apk
+*.aab
+npm-debug.*
+
+# Berisi kunci API, jadi tidak ikut ke repo. Strukturnya ada di README.
+.env
+eas.json
